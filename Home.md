@@ -13,6 +13,8 @@ RT4ALL (Real Time For All) is a team composed by computer and telecomunication e
 * Juan Carlos Chaves Puertas: Computer Hardware Engineer 
 * Pedro ... : Computer Hardware Engineer
 * Lucía Álvarez González: Telecomunication Engineer
+* Miguel Guindos Casquel: Mathematicianx
+* Cristóbal Ruiz Olivencia: Computer Engineer
 
 The goal of this challenge is to create a distribuited system teleoperated with the capability of controlling the movement of a robot. Thanks to different kinds of sensor and cameras, the design must recopilate information from the environment. The solution would means an important aporte in the Industrial Internet. 
 
