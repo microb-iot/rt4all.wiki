@@ -22,12 +22,14 @@ The proposal of RT4ALL to face this challenge is introduced in detail in this wi
 
 
 ## Motivation<a name="id2"></a>
-RT4ALL proposal .... cosiste en crear una API que facilitará el desarrollo de sistemas de telepresentacia y control remoto  
+RT4ALL proposal .... 
 
-## What is our APINAME!?<a name="id3"></a>
-In a distribuited environment, it is neccessary to comunicate the different software and hardware component which are connected to the network. Our project consists of an API that allows the remote control of a distributed operating system from a server to the different modules that are intended to manage. For this, we have made use of the technology RTI Connect DDS developed by [RTI](https://www.rti.com/). Thanks to its architecture which is completely decentralized, applications automatically discover each other and communicate peer-to-peer. Connecxt DDS does not require does not require any centralized message brokers, services or servers. This not only reduces development, integration and maintenance costs, but also eliminate single points of failure.
+## What is our solution?<a name="id3"></a>
+In an industrial distribuited environment, it is neccessary to comunicate the different hardware  and software component which are connected to different networks. Our project consists of make transparent to the user the conection of the devices, independently of the network. For this, we have made use of the technology RTI Connect DDS developed by [RTI](https://www.rti.com/). Thanks to its architecture which is completely decentralized, applications automatically discover each other and communicate peer-to-peer. Connecxt DDS does not require any centralized message brokers, services or servers. This not only reduces development, integration and maintenance costs, but also eliminate single points of failure. 
 
-APINAME! include an intuitive interface which facilitates the control of the connected devices, offering information that collects of the different sensors as well as the possibility of obtaining video in streaming of each connected device with camera. In addition, through the interface, the user can move the robot remotly.
+Moreover, we have developed a tool that allows the remote control of a distributed operating system from a server to the different modules that are intended to manage.
+
+Our tool include an intuitive interface which facilitates the control of the connected devices, offering information that collects of the different sensors as well as the possibility of obtaining video in streaming of each connected device with camera. In addition, through the interface, the user can move the robot remotly. This interface is scalable and customizable to conform to the user requirement. In this way, this software can be adapted to control different hardware environment, so it is a tool to facilitate different industrial works.
 
 EXAMPLES AND IVY USE
 
