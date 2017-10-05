@@ -8,7 +8,7 @@
 
 
 ## Who is RT4ALL?<a name="id1"></a>
-RT4ALL (Real Time For All) is a team composed by computer and telecomunication engineers who joined to face the [VII Technological Challenge] (https://etsiit.ugr.es/pages/vii_desafio_tecnologico) of University of Granada:
+RT4ALL (Real Time For All) is a team composed by computer and telecomunication engineers who joined to face the [VII Technologic Challenge](https://etsiit.ugr.es/pages/vii_desafio_tecnologico) of University of Granada:
 
 * Juan Carlos Chaves Puertas: Computer Hardware Engineer 
 * Pedro ... : Computer Hardware Engineer
