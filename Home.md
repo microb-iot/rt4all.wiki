@@ -8,7 +8,7 @@
 
 
 ## Who is RT4ALL?<a name="id1"></a>
-RT4ALL (Real Time For All) is a team composed by computer and telecomunication engineers who joined to face the[VII Technological Challenge](https://etsiit.ugr.es/pages/vii_desafio_tecnologico) of University of Granada:
+RT4ALL (Real Time For All) is a team composed by computer and telecomunication engineers who joined to face the[VII Technological Challenge] (https://etsiit.ugr.es/pages/vii_desafio_tecnologico) of University of Granada:
 
 * Juan Carlos Chaves Puertas: Computer Hardware Engineer 
 * Pedro ... : Computer Hardware Engineer
@@ -23,7 +23,9 @@ The proposal of RT4ALL to face this challenge is introduced in detail in this wi
 RT4ALL proposal .... cosiste en crear una API que facilitará el desarrollo de sistemas de telepresentacia y control remoto  
 
 ## What is our APINAME!?<a name="id3"></a>
-In a distribuited environment, it is neccessary to comunicate the different software and hardware component which are connected to the network. 
+In a distribuited environment, it is neccessary to comunicate the different software and hardware component which are connected to the network. Our project consists of an API that allows the remote control of a distributed operating system from a server to the different modules that are intended to manage. For this, we have made use of the technology RTI Connect DDS developed by [RTI](https://www.rti.com/). Thanks to its architecture which is completely decentralized, applications automatically discover each other and communicate peer-to-peer. Connecxt DDS does not requi does not require any centralized message brokers, services or servers. This not only reduces development, integration and maintenance costs, but also eliminate single points of failure.
+
+
 
 
 ## What problem does our solution solve?<a name="id4"></a>
