@@ -23,7 +23,14 @@ The proposal of RT4ALL to face this challenge is introduced in detail in this wi
 RT4ALL proposal .... cosiste en crear una API que facilitará el desarrollo de sistemas de telepresentacia y control remoto  
 
 ## What is our APINAME!?<a name="id3"></a>
-In a distribuited environment, it is neccessary to comunicate the different software and hardware component which are connected to the network. Our project consists of an API that allows the remote control of a distributed operating system from a server to the different modules that are intended to manage. For this, we have made use of the technology RTI Connect DDS developed by [RTI](https://www.rti.com/). Thanks to its architecture which is completely decentralized, applications automatically discover each other and communicate peer-to-peer. Connecxt DDS does not requi does not require any centralized message brokers, services or servers. This not only reduces development, integration and maintenance costs, but also eliminate single points of failure.
+In a distribuited environment, it is neccessary to comunicate the different software and hardware component which are connected to the network. Our project consists of an API that allows the remote control of a distributed operating system from a server to the different modules that are intended to manage. For this, we have made use of the technology RTI Connect DDS developed by [RTI](https://www.rti.com/). Thanks to its architecture which is completely decentralized, applications automatically discover each other and communicate peer-to-peer. Connecxt DDS does not require does not require any centralized message brokers, services or servers. This not only reduces development, integration and maintenance costs, but also eliminate single points of failure.
+
+APINAME! include an intuitive interface which facilitates the control of the connected devices, offering information that collects of the different sensors as well as the possibility of obtaining video in streaming of each connected device with camera. In addition, through the interface, the user can move the robot remotly.
+
+EXAMPLES AND IVY USE
+
+In this proyect we present XXX examples of use of APINAME!.
+
 
 
 
