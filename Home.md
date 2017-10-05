@@ -7,10 +7,31 @@
 6. [Future work](#id3)
 
 
-## Who we are?<a name="id1"></a>
-Texto del primer apartado
+## Who is RT4ALL?<a name="id1"></a>
+RT4ALL (Real Time For All) is a team composed by computer and telecomunication engineers who joined to face the[VII Technological Challenge](https://etsiit.ugr.es/pages/vii_desafio_tecnologico) of University of Granada:
+
+* Juan Carlos Chaves Puertas: Computer Hardware Engineer 
+* Pedro ... : Computer Hardware Engineer
+* Lucía Álvarez González: Telecomunication Engineer
+
+The goal of this challenge is to create a distribuited system teleoperated with the capability of controlling the movement of a robot. Thanks to different kinds of sensor and cameras, the design must recopilate information from the environment. The solution would means an important aporte in the Industrial Internet. 
+
+The proposal of RT4ALL to face this challenge is introduced in detail in this wiki. 
+
+
 ## Motivation<a name="id2"></a>
-Texto del segundo apartado
+RT4ALL proposal .... cosiste en crear una API que facilitará el desarrollo de sistemas de telepresentacia y control remoto  
+
+## What is our APINAME!?<a name="id3"></a>
+In a distribuited environment, it is neccessary to comunicate the different software and hardware component which are connected to the network. 
+
+
+## What problem does our solution solve?<a name="id4"></a>
+
+
+## How does APINAME!! accomplish its goals?<a name="id5"></a>
+
+## Future Work<a name="id5"></a>
 
 
 
