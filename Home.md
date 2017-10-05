@@ -36,11 +36,15 @@ In this proyect we present XXX examples of use of APINAME!.
 
 
 
-
 ## What problem does our solution solve?<a name="id4"></a>
 
 
 ## How does APINAME!! accomplish its goals?<a name="id5"></a>
+
+APINAME! does it by:
+
+* Connecting devices transparently for the user creating a distribuited operating system by using RTI Connect DDS.
+* Demonstrating its functionality through different examples.
 
 ## Future Work<a name="id5"></a>
 
