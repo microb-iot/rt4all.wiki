@@ -18,11 +18,12 @@ RT4ALL (Real Time For All) is a team composed by computer and telecomunication e
 
 The goal of this challenge is to create a distribuited system teleoperated with the capability of controlling the movement of a robot. Thanks to different kinds of sensor and cameras, the design must recopilate information from the environment. The solution would means an important aporte in the Industrial Internet. 
 
-The proposal of RT4ALL to face this challenge is introduced in detail in this wiki. 
+The proposal develeped by RT4ALL to face this challenge is introduced in detail in this wiki. 
 
 
 ## Motivation<a name="id2"></a>
-RT4ALL proposal .... 
+The industrial revolution is known as Industrial Internet. This is the digitization of industry and other economic sectors, and the aplication of Internet of Things in the production processes. Industrial Internet of Things is based on the concept that intelligent machines are capable of performing tasks in the industry more efficiently than a human. This allows companies to achieve better results and solve problems early, saving money, time and effort.
+
 
 ## What is our solution?<a name="id3"></a>
 In an industrial distribuited environment, it is neccessary to comunicate the different hardware  and software component which are connected to different networks. Our project consists of make transparent to the user the conection of the devices, independently of the network. For this, we have made use of the technology RTI Connect DDS developed by [RTI](https://www.rti.com/). Thanks to its architecture which is completely decentralized, applications automatically discover each other and communicate peer-to-peer. Connecxt DDS does not require any centralized message brokers, services or servers. This not only reduces development, integration and maintenance costs, but also eliminate single points of failure. 
