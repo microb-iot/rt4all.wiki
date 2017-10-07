@@ -13,7 +13,7 @@ RT4ALL (Real Time For All) is a team composed by computer and telecomunication e
 * Juan Carlos Chaves Puertas: Computer Hardware Engineer 
 * Pedro Jesús Torres Barrilado : Computer Hardware Engineer
 * Lucía Álvarez González: Telecomunication Engineer
-* Miguel Guindos Casquel: Mathematicianx
+* Miguel Guindos Casquel: Mathematician
 * Cristóbal Ruiz Olivencia: Computer Engineer
 
 The goal of this challenge is to create a distribuited system teleoperated with the capability of controlling the movement of a robot. Thanks to different kinds of sensor and cameras, the design must recopilate information from the environment. The solution would means an important aporte in the Industrial Internet. 
@@ -22,7 +22,7 @@ The proposal develeped by RT4ALL to face this challenge is introduced in detail 
 
 
 ## Motivation<a name="id2"></a>
-The industrial revolution is known as Industrial Internet. This is the digitization of industry and other economic sectors, and the aplication of Internet of Things in the production processes. Industrial Internet of Things is based on the concept that intelligent machines are capable of performing tasks in the industry more efficiently than a human. This allows companies to achieve better results and solve problems early, saving money, time and effort.
+The industrial revolution is known as Industrial Internet. This is the digitization of industry and other economic sectors, and the aplication of Internet of Things in the production processes. Industrial Internet of Things is based on the concept that smart machines are capable of performing tasks in the industry more efficiently than a human. This allows companies to achieve better results and solve problems early, saving money, time and effort.
 
 The motivation of this project is to contribute to the development of the Industrial Internet, creating an innovative solution that represents a great challenge for the team. Given the potential of RTI technology, we decided to include such technology in our project. This has allowed us to create an environment in which different devices can be connected in a completely transparent way to the user, and therefore controlled remotely through our own software.
 
@@ -34,9 +34,11 @@ Moreover, we have developed a tool that allows the remote control of a distribut
 
 Our tool include an intuitive interface which facilitates the control of the connected devices, offering information that collects of the different sensors as well as the possibility of obtaining video in streaming of each connected device with camera. In addition, through the interface, the user can move the robot remotly. This interface is scalable and customizable to conform to the user requirement. In this way, this software can be adapted to control different hardware environment, so it is a tool to facilitate different industrial works.
 
-EXAMPLES AND IVY USE
+In this proyect we present awe present a use case of our tool with which we demonstrate the potential of our software. For this, we have created a robot with different types of sensors (temperature, humidity ...), fans and a camera to allow to obtain streaming video of the robot remotely and in real time.
 
-In this proyect we present XXX examples of use of APINAME!.
+Furthermore, we use [Ivy IoT Gateway](http://git.whitewallenergy.com/whitewall/ivy_gw/wikis/home). Ivy is a lower power consumption developed by [WhiteWall Energy](http://whitewallenergy.com/es/) that allows the integration of Modbus networks and WiFi nodes in industrial environments. 
+
+
 
 
 
