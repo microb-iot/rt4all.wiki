@@ -1,9 +1,9 @@
 **Contents**   
 1. [Who is RT4ALL?](#id1)
 2. [Motivation](#id2)
-3. [What is our APINAME!!](#id3)
+3. [What is our solution?](#id3)
 4. [What problem does our solution solve?](#id4)
-5. [How does APINAME!! accomplish its goals?](#id3)
+5. [How does out tool accomplish its goals?](#id3)
 6. [Future work](#id3)
 
 
@@ -46,7 +46,7 @@ We have created adaptable and scalable software in different distributed environ
 
 Furthermore, we have used Ivy to create an local network in order to use another tecnhologies created by current companies that are working full in the advance of Industry 4.0.
 
-## How does tour tool accomplish its goals?<a name="id5"></a>
+## How does our tool accomplish its goals?<a name="id5"></a>
 
 APINAME! does it by:
 
