@@ -34,19 +34,15 @@ Moreover, we have developed a tool that allows the remote control of a distribut
 
 Our tool include an intuitive interface which facilitates the control of the connected devices, offering information that collects of the different sensors as well as the possibility of obtaining video in streaming of each connected device with camera. In addition, through the interface, the user can move the robot remotly. This interface is scalable and customizable to conform to the user requirement. In this way, this software can be adapted to control different hardware environment, so it is a tool to facilitate different industrial works.
 
-In this proyect we present awe present a use case of our tool with which we demonstrate the potential of our software. For this, we have created a robot with different types of sensors (temperature, humidity ...), fans and a camera to allow to obtain streaming video of the robot remotely and in real time.
+In this proyect we present a use case of our tool with which we demonstrate the potential of our software. For this, we have created a robot with different types of sensors (temperature, humidity ...), fans and a camera to allow to obtain streaming video of the robot remotely and in real time.
 
 Furthermore, we use [Ivy IoT Gateway](http://git.whitewallenergy.com/whitewall/ivy_gw/wikis/home). Ivy is a lower power consumption developed by [WhiteWall Energy](http://whitewallenergy.com/es/) that allows the integration of Modbus networks and WiFi nodes in industrial environments. 
 
-
-
-
-
-
 ## What problem does our solution solve?<a name="id4"></a>
 
+Our solution allows the connection of the different devices automatically and completely transparent for the user, as well as the possibility of remotely obtaining system information in real time. In addition, thanks to the real-time communication of the server with the distributed system, it allows the exchange of orders for the movement of the robot.
 
-## How does APINAME!! accomplish its goals?<a name="id5"></a>
+## How does tour tool accomplish its goals?<a name="id5"></a>
 
 APINAME! does it by:
 
