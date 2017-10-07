@@ -28,13 +28,13 @@ The motivation of this project is to contribute to the development of the Indust
 
 
 ## What is our solution?<a name="id3"></a>
-In an industrial distribuited environment, it is neccessary to comunicate the different hardware  and software component which are connected to different networks. Our project consists of make transparent to the user the conection of the devices, independently of the network. For this, we have made use of the technology RTI Connect DDS developed by [RTI](https://www.rti.com/). Thanks to its architecture which is completely decentralized, applications automatically discover each other and communicate peer-to-peer. Connecxt DDS does not require any centralized message brokers, services or servers. This not only reduces development, integration and maintenance costs, but also eliminate single points of failure. 
+In an industrial distribuited environment, it is neccessary to comunicate the different hardware and software components which are connected to different networks. Our project consists of make transparent to the user the conection of the devices, independently of the network. For this, we have made use of the technology RTI Connect DDS developed by [RTI](https://www.rti.com/). Thanks to its architecture which is completely decentralized, applications automatically discover each other and communicate peer-to-peer. Connecxt DDS does not require any centralized message brokers, services or servers. This not only reduces development, integration and maintenance costs, but also eliminate single points of failure. 
 
-Moreover, we have developed a tool that allows the remote control of a distributed operating system from a server to the different modules that are intended to manage.
+Moreover, we have developed a software tool that allows the remote control of diferentes distributed operating systems from a server obteining information to the different modules that are intended to manage as well as the possibility to remotely control each machine.
 
-Our tool include an intuitive interface which facilitates the control of the connected devices, offering information that collects of the different sensors as well as the possibility of obtaining video in streaming of each connected device with camera. In addition, through the interface, the user can move the robot remotly. This interface is scalable and customizable to conform to the user requirement. In this way, this software can be adapted to control different hardware environment, so it is a tool to facilitate different industrial works.
+Our tool include an intuitive interface which facilitates the control of the connected devices, offering information that collects of the different sensors of each machine as well as the possibility of obtaining video in streaming of each connected device with camera. In addition, through the interface, the user can move the robot remotly. This interface is scalable and customizable to conform to the user requirement. In this way, this software can be adapted to control different hardware environment, so it is a tool to facilitate different industrial works.
 
-In this proyect we present a use case of our tool with which we demonstrate the potential of our software. For this, we have created a robot with different types of sensors (temperature, humidity ...), fans and a camera to allow to obtain streaming video of the robot remotely and in real time.
+In this proyect we present a use case of our tool with which we demonstrate the potential of our software. For this, we have created a robot with different types of sensors (temperature, humidity ...), fans and a camera to allow to obtain streaming video of the robot remotely and in real time. 
 
 Furthermore, we use [Ivy IoT Gateway](http://git.whitewallenergy.com/whitewall/ivy_gw/wikis/home). Ivy is a lower power consumption developed by [WhiteWall Energy](http://whitewallenergy.com/es/) that allows the integration of Modbus networks and WiFi nodes in industrial environments. 
 
@@ -54,7 +54,7 @@ APINAME! does it by:
 * Demonstrating its functionality through different examples.
 
 ## Future Work<a name="id5"></a>
-So far we have created a basic prototype to demonstrate the philosophy of our proposal as well as the correct operation of it. However, it is interesting to continue the project by implementing more complex systems with more specific functionalities.
+So far we have created a basic prototype to demonstrate the philosophy of our proposal as well as the correct operation of it. However, it is interesting to continue the project by implementing more complex systems with more specific functionalities. On the other hand, it is importat tu adapt our technology to the current companies. In this context, it is important to:
 
 * Use new modules used in industries.
 * Adapt the communication to the different protocols used by different industries.
