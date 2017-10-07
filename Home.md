@@ -42,6 +42,10 @@ Furthermore, we use [Ivy IoT Gateway](http://git.whitewallenergy.com/whitewall/i
 
 Our solution allows the connection of the different devices automatically and completely transparent for the user, as well as the possibility of remotely obtaining system information in real time. In addition, thanks to the real-time communication of the server with the distributed system, it allows the exchange of orders for the movement of the robot.
 
+We have created adaptable and scalable software in different distributed environments. This prototype shows how we can control and manage a prototype robot that would simulate one or several machines of an industry. With RTI, a peer-to-peer communication is established between all the devices of the robot and with the host that manages it. Through the interface designed, we can obtain information in real time of the robot and its environment, as well as the possibility of remote control.
+
+Furthermore, we have used Ivy to create an local network in order to use another tecnhologies created by current companies that are working full in the advance of Industry 4.0.
+
 ## How does tour tool accomplish its goals?<a name="id5"></a>
 
 APINAME! does it by:
