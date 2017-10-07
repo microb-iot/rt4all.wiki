@@ -54,6 +54,11 @@ APINAME! does it by:
 * Demonstrating its functionality through different examples.
 
 ## Future Work<a name="id5"></a>
+So far we have created a basic prototype to demonstrate the philosophy of our proposal as well as the correct operation of it. However, it is interesting to continue the project by implementing more complex systems with more specific functionalities.
+
+* Use new modules used in industries.
+* Adapt the communication to the different protocols used by different industries.
+* Improve the interface.
 
 
 
