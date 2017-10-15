@@ -14,7 +14,7 @@ RT4ALL (Real Time For All) is a team composed by computer and telecomunication e
 * Juan Carlos Chaves Puertas (lobolanja@gmail.com / lobolanja@correo.ugr.es) : Computer Hardware Engineer 
 * Pedro Jesús Torres Barrilado (pedrotoba.1512@gmail.com / pedrotoba@correo.ugr.es): Computer Hardware Engineer
 
-
+![team](https://raw.githubusercontent.com/lobolanja/rt4all/master/_pictures/IMG_20171015_235530.jpg)
 The goal of this challenge is to create a distribuited system teleoperated with the capability of controlling the movement of a robot. Through the use of several sensors and one camera, the design allows recopilate information from the environment. The solution would means an important contribution to the Industrial Internet. 
 
 The proposal develeped by RT4ALL to face this challenge is introduced in detail in this wiki. In any case, we encourage the reader to contact us through any of the above emails in order to resolve any doubts that arise.
