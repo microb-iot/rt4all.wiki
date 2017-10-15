@@ -7,6 +7,8 @@
     3. Report data
     4. Camera
 4. Configuration
+    1. Raspberry pi
+    2. PC
 5. Use examples
 6. FAQ
 
