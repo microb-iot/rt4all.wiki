@@ -1,7 +1,6 @@
  Home
 1. Getting started
-2. How it works
-3. Modules
+2. Modules
     1. GUI
     2. Communication Protocol
         1. RTI & Socket
@@ -9,7 +8,7 @@
         
     3. Reports module
     4. Camera
-4. Configuration
+3. Configuration
     1. Raspberry pi
     2. PC
 
