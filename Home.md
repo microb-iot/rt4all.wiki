@@ -11,7 +11,7 @@
 RT4ALL (Real Time For All) is a team composed by computer and telecomunication engineers who joined to face the [VII Technologic Challenge](https://etsiit.ugr.es/pages/vii_desafio_tecnologico) of University of Granada, Spain. The developers of the project are:
 
 * Lucía Álvarez González (luciaalvarez.gr@gmail.com / luciaalvarez@correo.ugr.es): Telecomunication Engineer
-* Juan Carlos Chaves Puertas (lobolanja@gmail.com / : Computer Hardware Engineer 
+* Juan Carlos Chaves Puertas (lobolanja@gmail.com / lobolanja@correo.ugr.es) : Computer Hardware Engineer 
 * Pedro Jesús Torres Barrilado (pedrotoba.1512@gmail.com / pedrotoba@correo.ugr.es): Computer Hardware Engineer
 
 
