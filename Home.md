@@ -54,7 +54,7 @@ Our tecnhology does it by:
 * Implementation of an intuitive GUI for sending orders to the robot. In addition, it shows the information of the environment received through the sensors of the robot as well as receive video in streaming and manage the position of the camera that incorporates the robot.
 
 ## Future Work<a name="id5"></a>
-So far we have created a basic prototype to demonstrate the philosophy of our proposal as well as the correct operation of it. However, it is interesting to continue the project by implementing more complex systems with more specific functionalities. On the other hand, it is importat tu adapt our technology to the current companies. In this context, it is important to:
+So far we have created a basic prototype to demonstrate the philosophy of our proposal as well as the correct operation of it. Given the very satisfactory results we have obtained, it is interesting to continue improving it by implementing more complex systems with more specific functionalities. On the other hand, it is importat tu adapt our technology to the current companies. In this context, it is important to:
 
 * Incorporation of new modules used in industries.
 * Adapt the communication to the different protocols used by different industries.
