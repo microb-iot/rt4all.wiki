@@ -60,6 +60,6 @@ So far we have created a basic prototype to demonstrate the philosophy of our pr
 * Incorporation of new modules used in industries.
 * Adapt the communication to the different protocols used by different industries.
 * Improve the interface with new functionalities.
-* Modularization and abstraction of the code
+* Modularization and abstraction of the code.
 
 
