@@ -10,14 +10,14 @@
 ## Who is RT4ALL?<a name="id1"></a>
 RT4ALL (Real Time For All) is a team composed by computer and telecomunication engineers who joined to face the [VII Technologic Challenge](https://etsiit.ugr.es/pages/vii_desafio_tecnologico) of University of Granada, Spain. The developers of the project are:
 
-* Lucía Álvarez González: Telecomunication Engineer
-* Juan Carlos Chaves Puertas: Computer Hardware Engineer 
-* Pedro Jesús Torres Barrilado : Computer Hardware Engineer
+* Lucía Álvarez González (luciaalvarez.gr@gmail.com / luciaalvarez@correo.ugr.es): Telecomunication Engineer
+* Juan Carlos Chaves Puertas (lobolanja@gmail.com / : Computer Hardware Engineer 
+* Pedro Jesús Torres Barrilado (pedrotoba.1512@gmail.com / pedrotoba@correo.ugr.es): Computer Hardware Engineer
 
 
-The goal of this challenge is to create a distribuited system teleoperated with the capability of controlling the movement of a robot. Thanks to different kinds of sensor and cameras, the design must recopilate information from the environment. The solution would means an important aporte in the Industrial Internet. 
+The goal of this challenge is to create a distribuited system teleoperated with the capability of controlling the movement of a robot. Through the use of several sensors and one camera, the design allows recopilate information from the environment. The solution would means an important contribution to the Industrial Internet. 
 
-The proposal develeped by RT4ALL to face this challenge is introduced in detail in this wiki. 
+The proposal develeped by RT4ALL to face this challenge is introduced in detail in this wiki. In any case, we encourage the reader to contact us through any of the above emails in order to resolve any doubts that arise.
 
 ## Motivation<a name="id2"></a>
 The industrial revolution is known as Industrial Internet. This is the digitization of industry and other economic sectors, and the aplication of Internet of Things in the production processes. Industrial Internet of Things is based on the concept that smart machines are capable of performing tasks in the industry more efficiently than a human. This allows companies to achieve better results and solve problems early, saving money, time and effort.
