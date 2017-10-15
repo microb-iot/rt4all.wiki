@@ -12,7 +12,4 @@
 4. Configuration
     1. Raspberry pi
     2. PC
-5. Use examples
-6. FAQ
 
-    
