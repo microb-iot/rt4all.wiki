@@ -4,6 +4,9 @@
 3. Modules
     1. GUI
     2. Communication Protocol
+        1. RTI & Socket
+        2. Rt4all_protocol
+        
     3. Report data
     4. Camera
 4. Configuration
