@@ -53,6 +53,7 @@ Our tecnhology does it by:
 * RTI technology for sending and receiving information from sensors.
 * Communication for remote control via sockets.
 * Implementation of an intuitive GUI for sending orders to the robot. In addition, it shows the information of the environment received through the sensors of the robot as well as receive video in streaming and manage the position of the camera that incorporates the robot.
+* Implementation of an own protocol based on Modbus RTU on uart and a frameworks to make easier its use. which allows us to communicate the Raspberry Pi and the different microcontrollers that form the system developed.
 
 ## Future Work<a name="id5"></a>
 So far we have created a basic prototype to demonstrate the philosophy of our proposal as well as the correct operation of it. Given the very satisfactory results we have obtained, it is interesting to continue improving it by implementing more complex systems with more specific functionalities. On the other hand, it is importat to adapt our technology to the current companies. In this context, it is important to:
@@ -60,6 +61,7 @@ So far we have created a basic prototype to demonstrate the philosophy of our pr
 * Incorporation of new modules used in industries.
 * Adapt the communication to the different protocols used by different industries.
 * Improve the interface with new functionalities.
+* complete the Rt4all protocol, with [CRC](https://en.wikipedia.org/wiki/Cyclic_redundancy_check) and more functions that can be included or eliminated depending on each project.
 * Modularization and abstraction of the code.
 
 
