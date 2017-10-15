@@ -7,7 +7,7 @@
         1. RTI & Socket
         2. Rt4all_protocol
         
-    3. Report data
+    3. Reports module
     4. Camera
 4. Configuration
     1. Raspberry pi
