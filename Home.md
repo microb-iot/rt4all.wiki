@@ -10,9 +10,10 @@
 ## Who is RT4ALL?<a name="id1"></a>
 RT4ALL (Real Time For All) is a team composed by computer and telecomunication engineers who joined to face the [VII Technologic Challenge](https://etsiit.ugr.es/pages/vii_desafio_tecnologico) of University of Granada:
 
+* Lucía Álvarez González: Telecomunication Engineer
 * Juan Carlos Chaves Puertas: Computer Hardware Engineer 
 * Pedro Jesús Torres Barrilado : Computer Hardware Engineer
-* Lucía Álvarez González: Telecomunication Engineer
+
 
 The goal of this challenge is to create a distribuited system teleoperated with the capability of controlling the movement of a robot. Thanks to different kinds of sensor and cameras, the design must recopilate information from the environment. The solution would means an important aporte in the Industrial Internet. 
 
@@ -48,15 +49,17 @@ Furthermore, we have used Ivy to create an local network in order to use another
 
 Our tecnhology does it by:
 
-* Connecting devices transparently for the user creating a distribuited operating system by using RTI Connect DDS.
-* Demonstrating its functionality through different examples.
+* Connecting devices transparently for the user creating a distribuited operating system by using RTI Connext DDS.
+* RTI technology for sending and receiving information from sensors.
+* Communication for remote control via sockets.
+* Implementation of an intuitive GUI for sending orders to the robot. In addition, it shows the information of the environment received through the sensors of the robot as well as receive video in streaming and manage the position of the camera that incorporates the robot.
 
 ## Future Work<a name="id5"></a>
 So far we have created a basic prototype to demonstrate the philosophy of our proposal as well as the correct operation of it. However, it is interesting to continue the project by implementing more complex systems with more specific functionalities. On the other hand, it is importat tu adapt our technology to the current companies. In this context, it is important to:
 
-* Use new modules used in industries.
+* Incorporation of new modules used in industries.
 * Adapt the communication to the different protocols used by different industries.
-* Improve the interface.
+* Improve the interface with new functionalities.
 
 
 
